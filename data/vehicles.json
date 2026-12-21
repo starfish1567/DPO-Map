@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:14:26.750170+00:00",
+  "generatedAt": "2026-12-21T01:22:01.840928+00:00",
   "source": "https://dashboard.dpo.cz/api/server",
   "count": 86,
   "typeCounts": {
@@ -38,7 +38,7 @@
       "standing": 70,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 2025516.63
+      "totalKm": 2025596.247
     },
     {
       "id": "DPO.VEH.01326",
@@ -70,7 +70,7 @@
       "standing": 70,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 990911.271
+      "totalKm": 990962.866
     },
     {
       "id": "DPO.VEH.01328",
@@ -102,7 +102,7 @@
       "standing": 70,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 969725.649
+      "totalKm": 969782.832
     },
     {
       "id": "DPO.VEH.01332",
@@ -134,7 +134,7 @@
       "standing": 70,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 898112.68
+      "totalKm": 898165.653
     },
     {
       "id": "DPO.VEH.01354",
@@ -198,7 +198,7 @@
       "standing": 77,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 708574.546
+      "totalKm": 708652.212
     },
     {
       "id": "DPO.VEH.01370",
@@ -230,7 +230,7 @@
       "standing": 77,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 798397.408
+      "totalKm": 798735.038
     },
     {
       "id": "DPO.VEH.01371",
@@ -262,7 +262,7 @@
       "standing": 77,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 840571.09
+      "totalKm": 840986.599
     },
     {
       "id": "DPO.VEH.01500",
@@ -294,7 +294,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 1810821.283
+      "totalKm": 1811133.289
     },
     {
       "id": "DPO.VEH.01502",
@@ -326,7 +326,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 2000092.745
+      "totalKm": 2000403.822
     },
     {
       "id": "DPO.VEH.01504",
@@ -358,7 +358,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 1930707.293
+      "totalKm": 1930998.77
     },
     {
       "id": "DPO.VEH.01505",
@@ -390,7 +390,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 2010602.936
+      "totalKm": 2010914.942
     },
     {
       "id": "DPO.VEH.01511",
@@ -422,7 +422,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 1788840.04
+      "totalKm": 1789104.016
     },
     {
       "id": "DPO.VEH.01515",
@@ -454,7 +454,7 @@
       "standing": 162,
       "jointCount": 2,
       "carriage": 2,
-      "totalKm": 1812059.244
+      "totalKm": 1812110.516
     },
     {
       "id": "DPO.VEH.01706",
@@ -486,7 +486,7 @@
       "standing": 127,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 483786.83
+      "totalKm": 484078.693
     },
     {
       "id": "DPO.VEH.01711",
@@ -518,7 +518,7 @@
       "standing": 127,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 455038.977
+      "totalKm": 455356.175
     },
     {
       "id": "DPO.VEH.01713",
@@ -550,7 +550,7 @@
       "standing": 127,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 470060.92
+      "totalKm": 470178.199
     },
     {
       "id": "DPO.VEH.01714",
@@ -614,7 +614,7 @@
       "standing": 127,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 453703.578
+      "totalKm": 453936.447
     },
     {
       "id": "DPO.VEH.01726",
@@ -646,7 +646,7 @@
       "standing": 127,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 478452.284
+      "totalKm": 478785.382
     },
     {
       "id": "DPO.VEH.01729",
@@ -710,7 +710,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 268522.147
+      "totalKm": 268835.929
     },
     {
       "id": "DPO.VEH.01761",
@@ -742,7 +742,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 257470.199
+      "totalKm": 257542.625
     },
     {
       "id": "DPO.VEH.01762",
@@ -806,7 +806,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 174571.106
+      "totalKm": 174643.532
     },
     {
       "id": "DPO.VEH.01767",
@@ -838,7 +838,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 270936.06
+      "totalKm": 271217.737
     },
     {
       "id": "DPO.VEH.01768",
@@ -870,7 +870,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 271976.656
+      "totalKm": 272257.37
     },
     {
       "id": "DPO.VEH.01777",
@@ -902,7 +902,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 255968.269
+      "totalKm": 256264.125
     },
     {
       "id": "DPO.VEH.01786",
@@ -934,7 +934,7 @@
       "standing": 140,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 144606.884
+      "totalKm": 144882.628
     },
     {
       "id": "DPO.VEH.03731",
@@ -966,7 +966,7 @@
       "standing": 68,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 628642.376
+      "totalKm": 629026.473
     },
     {
       "id": "DPO.VEH.03733",
@@ -998,7 +998,7 @@
       "standing": 68,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 669302.042
+      "totalKm": 669706.702
     },
     {
       "id": "DPO.VEH.03738",
@@ -1062,7 +1062,7 @@
       "standing": 68,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 580039.194
+      "totalKm": 580173.38
     },
     {
       "id": "DPO.VEH.03741",
@@ -1126,7 +1126,7 @@
       "standing": 54,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 273889.657
+      "totalKm": 274162.861
     },
     {
       "id": "DPO.VEH.03744",
@@ -1222,7 +1222,7 @@
       "standing": 54,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 249288.797
+      "totalKm": 249578.646
     },
     {
       "id": "DPO.VEH.03752",
@@ -1318,7 +1318,7 @@
       "standing": 54,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 191989.381
+      "totalKm": 192263.033
     },
     {
       "id": "DPO.VEH.03758",
@@ -1350,7 +1350,7 @@
       "standing": 54,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 185682.173
+      "totalKm": 185887.219
     },
     {
       "id": "DPO.VEH.05014",
@@ -1382,7 +1382,7 @@
       "standing": 57,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 241759.62
+      "totalKm": 241767.62
     },
     {
       "id": "DPO.VEH.05015",
@@ -1414,7 +1414,7 @@
       "standing": 57,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 271681
+      "totalKm": 271689
     },
     {
       "id": "DPO.VEH.05017",
@@ -1446,7 +1446,7 @@
       "standing": 57,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 256377.837
+      "totalKm": 256675.833
     },
     {
       "id": "DPO.VEH.05021",
@@ -1478,7 +1478,7 @@
       "standing": 57,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 227998.055
+      "totalKm": 228329.464
     },
     {
       "id": "DPO.VEH.05023",
@@ -1510,7 +1510,7 @@
       "standing": 57,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 263059.174
+      "totalKm": 263398.156
     },
     {
       "id": "DPO.VEH.05305",
@@ -1574,7 +1574,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 1011594.539
+      "totalKm": 1011864.736
     },
     {
       "id": "DPO.VEH.07126",
@@ -1606,7 +1606,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 1125794.206
+      "totalKm": 1126152.265
     },
     {
       "id": "DPO.VEH.07141",
@@ -1638,7 +1638,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 851636.699
+      "totalKm": 851800.393
     },
     {
       "id": "DPO.VEH.07143",
@@ -1670,7 +1670,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 865193.591
+      "totalKm": 865530.212
     },
     {
       "id": "DPO.VEH.07152",
@@ -1702,7 +1702,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 900725.818
+      "totalKm": 900977.782
     },
     {
       "id": "DPO.VEH.07155",
@@ -1734,7 +1734,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 732663.627
+      "totalKm": 732805.671
     },
     {
       "id": "DPO.VEH.07174",
@@ -1766,7 +1766,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 738880.752
+      "totalKm": 739193.162
     },
     {
       "id": "DPO.VEH.07183",
@@ -1798,7 +1798,7 @@
       "standing": 58,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 722272.156
+      "totalKm": 722425.923
     },
     {
       "id": "DPO.VEH.07194",
@@ -1862,7 +1862,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 625683.548
+      "totalKm": 626036.099
     },
     {
       "id": "DPO.VEH.07231",
@@ -1894,7 +1894,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 626745.513
+      "totalKm": 626770.913
     },
     {
       "id": "DPO.VEH.07234",
@@ -1926,7 +1926,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 629965.505
+      "totalKm": 630324.744
     },
     {
       "id": "DPO.VEH.07237",
@@ -1958,7 +1958,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 679681.746
+      "totalKm": 680035.06
     },
     {
       "id": "DPO.VEH.07240",
@@ -1990,7 +1990,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 657493.82
+      "totalKm": 657703.815
     },
     {
       "id": "DPO.VEH.07243",
@@ -2022,7 +2022,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 733510.403
+      "totalKm": 733872.849
     },
     {
       "id": "DPO.VEH.07244",
@@ -2054,7 +2054,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 797460.409
+      "totalKm": 797814.469
     },
     {
       "id": "DPO.VEH.07248",
@@ -2086,7 +2086,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 648006.585
+      "totalKm": 648255.604
     },
     {
       "id": "DPO.VEH.07252",
@@ -2118,7 +2118,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 543569.333
+      "totalKm": 543893.213
     },
     {
       "id": "DPO.VEH.07254",
@@ -2182,7 +2182,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 537264.841
+      "totalKm": 537575.784
     },
     {
       "id": "DPO.VEH.07261",
@@ -2214,7 +2214,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 604516.385
+      "totalKm": 604919.1
     },
     {
       "id": "DPO.VEH.07271",
@@ -2246,7 +2246,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 606148.537
+      "totalKm": 606503.073
     },
     {
       "id": "DPO.VEH.07274",
@@ -2278,7 +2278,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 666973.796
+      "totalKm": 667359.073
     },
     {
       "id": "DPO.VEH.07275",
@@ -2310,7 +2310,7 @@
       "standing": 59,
       "jointCount": 0,
       "carriage": 2,
-      "totalKm": 588005.673
+      "totalKm": 588206.085
     },
     {
       "id": "DPO.VEH.07304",
@@ -2342,7 +2342,7 @@
       "standing": 17,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 211475.4
+      "totalKm": 211594.094
     },
     {
       "id": "DPO.VEH.07771",
@@ -2470,7 +2470,7 @@
       "standing": 62,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 864453.969
+      "totalKm": 864587.122
     },
     {
       "id": "DPO.VEH.07787",
@@ -2502,7 +2502,7 @@
       "standing": 62,
       "jointCount": 0,
       "carriage": 1,
-      "totalKm": 766968.084
+      "totalKm": 767133.37
     },
     {
       "id": "DPO.VEH.07884",
@@ -2534,7 +2534,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 532083.055
+      "totalKm": 532431.08
     },
     {
       "id": "DPO.VEH.07888",
@@ -2566,7 +2566,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 257879.994
+      "totalKm": 258055.495
     },
     {
       "id": "DPO.VEH.07892",
@@ -2598,7 +2598,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 437898.862
+      "totalKm": 438170.775
     },
     {
       "id": "DPO.VEH.07896",
@@ -2630,7 +2630,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 407299.403
+      "totalKm": 407561.381
     },
     {
       "id": "DPO.VEH.07897",
@@ -2662,7 +2662,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 465400.505
+      "totalKm": 465755.35
     },
     {
       "id": "DPO.VEH.07913",
@@ -2694,7 +2694,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 532958.184
+      "totalKm": 533285.37
     },
     {
       "id": "DPO.VEH.07915",
@@ -2726,7 +2726,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 616942.477
+      "totalKm": 617343.299
     },
     {
       "id": "DPO.VEH.07921",
@@ -2758,7 +2758,7 @@
       "standing": 97,
       "jointCount": 1,
       "carriage": 2,
-      "totalKm": 313536.171
+      "totalKm": 313798.53
     }
   ]
 }
